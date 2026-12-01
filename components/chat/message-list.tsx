@@ -86,7 +86,7 @@ export function MessageList({
                           key={`${message.id}-file-${partIndex}`}
                           src={part.url}
                           alt="생성된 이미지"
-                          className="max-h-80 max-w-full rounded-xl border bg-white"
+                          className="h-auto max-h-80 w-auto max-w-full self-start rounded-xl border bg-white object-contain"
                         />
                       );
                     }

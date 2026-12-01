@@ -193,6 +193,14 @@
   text-underline-offset: 2px;
 }
 
+.chat-markdown img {
+  height: auto;
+  width: auto;
+  max-width: 100%;
+  max-height: 20rem;
+  object-fit: contain;
+}
+
 .chat-markdown blockquote {
   border-left: 2px solid var(--border);
   padding-left: 0.8rem;
